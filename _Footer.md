@@ -1,0 +1,1 @@
+![Mecurial](http://aeth1r.athelo.net/mecurial/variants/dark.svg)
